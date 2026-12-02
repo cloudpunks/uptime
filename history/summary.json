@@ -50,22 +50,23 @@
     "url": "https://git.cloudpunks.io",
     "icon": "https://icons.duckduckgo.com/ip3/git.cloudpunks.io.ico",
     "slug": "cloudpunks-git",
-    "status": "up",
+    "status": "down",
     "uptime": "99.95%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 958,
-    "timeDay": 910,
-    "timeWeek": 1109,
-    "timeMonth": 1089,
-    "timeYear": 959,
+    "time": 956,
+    "timeDay": 648,
+    "timeWeek": 1018,
+    "timeMonth": 1067,
+    "timeYear": 958,
     "dailyMinutesDown": {
       "2025-12-22": 173,
       "2026-01-18": 25,
       "2026-01-26": 17,
-      "2026-03-03": 38
+      "2026-03-03": 38,
+      "2026-12-02": 0
     }
   },
   {
