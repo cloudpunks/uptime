@@ -74,17 +74,17 @@
     "url": "https://marketplace.cloudpunks.de/",
     "icon": "https://icons.duckduckgo.com/ip3/marketplace.cloudpunks.de.ico",
     "slug": "cloudpunks-marketplace",
-    "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.62%",
-    "uptimeYear": "99.77%",
-    "time": 1266,
-    "timeDay": 1187,
-    "timeWeek": 1582,
-    "timeMonth": 1635,
-    "timeYear": 1396,
+    "status": "up",
+    "uptime": "99.77%",
+    "uptimeDay": "97.51%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.76%",
+    "time": 1268,
+    "timeDay": 1424,
+    "timeWeek": 1592,
+    "timeMonth": 1636,
+    "timeYear": 1397,
     "dailyMinutesDown": {
       "2025-12-17": 84,
       "2026-01-21": 46,
@@ -111,7 +111,7 @@
       "2026-11-21": 19,
       "2026-11-24": 102,
       "2026-11-25": 45,
-      "2026-12-16": 0
+      "2026-12-16": 36
     }
   }
 ]
